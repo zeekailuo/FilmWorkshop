@@ -1,0 +1,1062 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		DB7F9B4E333FE63ABF2EC647 /* Tests/Regression/PreflightTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/Regression/PreflightTests.swift"; sourceTree = SOURCE_ROOT;};
+		ACF6355F28C6E63F2DC54567 /* Tests/Regression/PreflightTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB7F9B4E333FE63ABF2EC647;};
+
+		FD40D70AEAFB82389AC8442A /* FilmWorkshop/Export/ExportJob.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Export/ExportJob.swift"; sourceTree = SOURCE_ROOT;};
+		117B426800D335D163B27EA9 /* FilmWorkshop/Export/ExportJob.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD40D70AEAFB82389AC8442A;};
+		317A9211AF3C9D1C61FEA67D /* FilmWorkshop/Features/RecentlyDeletedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Features/RecentlyDeletedView.swift"; sourceTree = SOURCE_ROOT;};
+		CFBB1108451840964BD42725 /* FilmWorkshop/Features/RecentlyDeletedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 317A9211AF3C9D1C61FEA67D;};
+		3343BF7B346614A0CF75E3AD /* FilmWorkshop/Services/RenderScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Services/RenderScheduler.swift"; sourceTree = SOURCE_ROOT;};
+		0E3FF1D92D066B446B33460A /* FilmWorkshop/Services/RenderScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3343BF7B346614A0CF75E3AD;};
+		A2F67ACBB30E22B8329571C1 /* FilmWorkshop/Services/WorkshopDiagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Services/WorkshopDiagnostics.swift"; sourceTree = SOURCE_ROOT;};
+		C31950AFA779381E316BD24A /* FilmWorkshop/Services/WorkshopDiagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2F67ACBB30E22B8329571C1;};
+
+		2AD51C54EC8B7A886614A981 /* Tests/Regression/LibraryIntegrityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/Regression/LibraryIntegrityTests.swift"; sourceTree = SOURCE_ROOT;};
+		231DD3FD9CEFB6630851DA1F /* Tests/Regression/LibraryIntegrityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AD51C54EC8B7A886614A981;};
+		73EAF56B4A5BF1ABFBF5CB08 /* Tests/Regression/PreviewExportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/Regression/PreviewExportTests.swift"; sourceTree = SOURCE_ROOT;};
+		9B3877ABCE584AD0D555449A /* Tests/Regression/PreviewExportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73EAF56B4A5BF1ABFBF5CB08;};
+
+		486A88BDF9CA2C1A2490E66B /* FilmWorkshop/Camera/CameraDial.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Camera/CameraDial.swift"; sourceTree = SOURCE_ROOT;};
+		914F03FC8617836C31AD042A /* FilmWorkshop/Camera/CameraDial.swift in Sources */ = {isa = PBXBuildFile; fileRef = 486A88BDF9CA2C1A2490E66B;};
+		0A2932DE6416BB988AFDD389 /* FilmWorkshop/Camera/CameraPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Camera/CameraPreview.swift"; sourceTree = SOURCE_ROOT;};
+		961BA511B72BD34E2990C7A0 /* FilmWorkshop/Camera/CameraPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2932DE6416BB988AFDD389;};
+		C9752F5C4B0A42F8CB86E5C1 /* FilmWorkshop/Camera/CaptureSaveCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Camera/CaptureSaveCoordinator.swift"; sourceTree = SOURCE_ROOT;};
+		092A6FDD093F2FFC94692D8B /* FilmWorkshop/Camera/CaptureSaveCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9752F5C4B0A42F8CB86E5C1;};
+		A7A63A2CED7FB3D89F4B9D94 /* Tests/CameraUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/CameraUITests.swift"; sourceTree = SOURCE_ROOT;};
+		924F954690D3616A9A1AB28C /* Tests/CameraUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7A63A2CED7FB3D89F4B9D94;};
+		4E4106E5716505F892A94ADF /* Tests/EditorUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/EditorUITests.swift"; sourceTree = SOURCE_ROOT;};
+		5C6C3B45148CE64FFEC6C353 /* Tests/EditorUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E4106E5716505F892A94ADF;};
+		A2117FAB497B40536C0A6D68 /* Tests/LibraryUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/LibraryUITests.swift"; sourceTree = SOURCE_ROOT;};
+		DBCBB59D391D8C0B0C87B9E2 /* Tests/LibraryUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2117FAB497B40536C0A6D68;};
+		66F3D0A4B9CBFC1600104537 /* Tests/LightTableUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/LightTableUITests.swift"; sourceTree = SOURCE_ROOT;};
+		DF874B9903F80C2616C2B894 /* Tests/LightTableUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66F3D0A4B9CBFC1600104537;};
+
+		C79D31A529764C7E57C5BB33 /* FilmWorkshop/Export/ExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Export/ExportService.swift"; sourceTree = SOURCE_ROOT;};
+		778EFB0CB5D9D2800037AFE0 /* FilmWorkshop/Export/ExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C79D31A529764C7E57C5BB33;};
+		E7DDB979842AF3936DCF7B47 /* FilmWorkshop/Export/SignatureStamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Export/SignatureStamp.swift"; sourceTree = SOURCE_ROOT;};
+		D570EB14A313FF87F6BB35D6 /* FilmWorkshop/Export/SignatureStamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7DDB979842AF3936DCF7B47;};
+		C675C0943B2F3FC1B84D263F /* FilmWorkshop/Export/TemporaryExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Export/TemporaryExport.swift"; sourceTree = SOURCE_ROOT;};
+		FB6792C5AC4577CCFF717358 /* FilmWorkshop/Export/TemporaryExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = C675C0943B2F3FC1B84D263F;};
+		FEFE475E1A405CDBD3DE40E0 /* FilmWorkshop/Services/FrameMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Services/FrameMetadata.swift"; sourceTree = SOURCE_ROOT;};
+		B3FCDD4145395BA3C2D5E69C /* FilmWorkshop/Services/FrameMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEFE475E1A405CDBD3DE40E0;};
+
+		5561749BDA0C97BB671EF07C /* FilmWorkshop/Library/LibraryRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Library/LibraryRepository.swift"; sourceTree = SOURCE_ROOT;};
+		72125295D0E5E35B05C99FED /* FilmWorkshop/Library/LibraryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5561749BDA0C97BB671EF07C;};
+		38EB1C6DEA405649ACA01521 /* FilmWorkshop/Library/LibraryStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Library/LibraryStorage.swift"; sourceTree = SOURCE_ROOT;};
+		220457699622EDDE44339AA6 /* FilmWorkshop/Library/LibraryStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38EB1C6DEA405649ACA01521;};
+		437BDDE661B8B1E203EC853D /* FilmWorkshop/Library/PhotoImport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Library/PhotoImport.swift"; sourceTree = SOURCE_ROOT;};
+		38ECAADB38C7C5B3CFD7B186 /* FilmWorkshop/Library/PhotoImport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 437BDDE661B8B1E203EC853D;};
+		A4F1966BCC5C970EFC545777 /* FilmWorkshop/Library/ThumbnailCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Library/ThumbnailCache.swift"; sourceTree = SOURCE_ROOT;};
+		58FB10A9B3AFC89261729408 /* FilmWorkshop/Library/ThumbnailCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4F1966BCC5C970EFC545777;};
+
+		ABF1A041D30FC19C9E1C9472 /* Tests/LibraryWorkflowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/LibraryWorkflowTests.swift"; sourceTree = SOURCE_ROOT;};
+		BA05C84F12ED9C600D7C6F56 /* Tests/LibraryWorkflowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABF1A041D30FC19C9E1C9472;};
+
+		79CE69976BAE35D6BA1B981A /* FilmWorkshop/Features/LightTableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Features/LightTableView.swift"; sourceTree = SOURCE_ROOT;};
+		F9D806C9F0D4DB1B6EFE36F6 /* FilmWorkshop/Features/LightTableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79CE69976BAE35D6BA1B981A;};
+		725F2A2AFD2C4C742AE38FC6 /* FilmWorkshop/Features/RecipeCopySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Features/RecipeCopySheet.swift"; sourceTree = SOURCE_ROOT;};
+		4F1D04CD36E72B500A659BA7 /* FilmWorkshop/Features/RecipeCopySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 725F2A2AFD2C4C742AE38FC6;};
+		331BF2CD75ED73D0B29B7139 /* FilmWorkshop/Models/LibraryWorkflow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Models/LibraryWorkflow.swift"; sourceTree = SOURCE_ROOT;};
+		DEF2E7B2BA300D999920B487 /* FilmWorkshop/Models/LibraryWorkflow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 331BF2CD75ED73D0B29B7139;};
+		8259C303846069AD1F5B8D90 /* SharedCore/LightTableLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SharedCore/LightTableLayout.swift"; sourceTree = SOURCE_ROOT;};
+		ADEACF78AE49B048CC35CFB8 /* SharedCore/LightTableLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8259C303846069AD1F5B8D90;};
+		E4819E39C32535D03A624F14 /* SharedCore/StoredTable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SharedCore/StoredTable.swift"; sourceTree = SOURCE_ROOT;};
+		E7BD6492A99E82BE8F1E3C22 /* SharedCore/StoredTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4819E39C32535D03A624F14;};
+
+		E1E9CE64CF6F16E2CCEA1C73 /* Tests/PrintWorkflowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/PrintWorkflowTests.swift"; sourceTree = SOURCE_ROOT;};
+		85EB78F71E34A7E54D04FC1D /* Tests/PrintWorkflowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1E9CE64CF6F16E2CCEA1C73;};
+
+		126BBD1CEDA0C8C3387C38B4 /* FilmWorkshop/Features/ContactSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Features/ContactSheetView.swift"; sourceTree = SOURCE_ROOT;};
+		1F79D59BA20DC656010D73CA /* FilmWorkshop/Features/ContactSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 126BBD1CEDA0C8C3387C38B4;};
+		39B62971FDBBC6CF36281B23 /* FilmWorkshop/Features/ExportSignature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Features/ExportSignature.swift"; sourceTree = SOURCE_ROOT;};
+		772A8F2ED7A8C3F30B6908FB /* FilmWorkshop/Features/ExportSignature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39B62971FDBBC6CF36281B23;};
+		7DD4A0588FE259E55B1F43EE /* FilmWorkshop/Features/FilmBrowser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Features/FilmBrowser.swift"; sourceTree = SOURCE_ROOT;};
+		AFAE4B23C21AE29796DA868D /* FilmWorkshop/Features/FilmBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DD4A0588FE259E55B1F43EE;};
+		BAF9D75D35B1F43D36BC2BCB /* FilmWorkshop/Services/ContactSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Services/ContactSheet.swift"; sourceTree = SOURCE_ROOT;};
+		B76EA54A6F0B06EEA4E078FE /* FilmWorkshop/Services/ContactSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF9D75D35B1F43D36BC2BCB;};
+
+
+		ED65E75A33DC812D16A10ED4 /* FilmWorkshop/Features/CameraSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Features/CameraSettingsView.swift"; sourceTree = SOURCE_ROOT;};
+		C46CC12EB1B5DB757EC7EDEF /* FilmWorkshop/Features/CameraSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED65E75A33DC812D16A10ED4;};
+		FFF4CE067046A0235CD38E8C /* SharedCore/ExportRecipe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SharedCore/ExportRecipe.swift"; sourceTree = SOURCE_ROOT;};
+		20C0B40B5091DE6F0711047F /* SharedCore/ExportRecipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFF4CE067046A0235CD38E8C;};
+
+		9D2427D5E5B48380612A4B2E /* Tests/CameraControlTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/CameraControlTests.swift"; sourceTree = SOURCE_ROOT;};
+		3A075A4790C3F6602F375745 /* Tests/CameraControlTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D2427D5E5B48380612A4B2E;};
+
+		BAA5B60BAE461B9897D7F98E /* FilmWorkshop/Camera/CameraControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Camera/CameraControls.swift"; sourceTree = SOURCE_ROOT;};
+		7791C64289CC1FD844FAC8B8 /* FilmWorkshop/Camera/CameraControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAA5B60BAE461B9897D7F98E;};
+
+		D9FE128DEF8D8DE813818EE4 /* Tests/FilmGateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/FilmGateTests.swift"; sourceTree = SOURCE_ROOT;};
+		5687FC24C613F56072FB2CD6 /* Tests/FilmGateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9FE128DEF8D8DE813818EE4;};
+		E284B1ABD49AFE08CECB2125 /* SharedCore/FilmGate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SharedCore/FilmGate.swift"; sourceTree = SOURCE_ROOT;};
+		22674736EA8D4B8FC173C8B3 /* SharedCore/FilmGate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E284B1ABD49AFE08CECB2125;};
+
+		33456098D4E532701CB3FDB3 /* Tests/CameraAcceptanceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/CameraAcceptanceTests.swift"; sourceTree = SOURCE_ROOT;};
+		23AA0A1608E2E35C625891B1 /* Tests/CameraAcceptanceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33456098D4E532701CB3FDB3;};
+
+		87BBE85598F3A7E9DE48C3B9 /* Tests/CameraTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/CameraTests.swift"; sourceTree = SOURCE_ROOT;};
+		A356850ABC29828AF744C6E8 /* Tests/CameraTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87BBE85598F3A7E9DE48C3B9;};
+		655B127D8E138049897D6D1E /* FilmWorkshop/Camera/CameraModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Camera/CameraModels.swift"; sourceTree = SOURCE_ROOT;};
+		BE541800C79DD10B1482B078 /* FilmWorkshop/Camera/CameraModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 655B127D8E138049897D6D1E;};
+		FE433D621DC708B257DB727A /* FilmWorkshop/Camera/CameraSessionController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Camera/CameraSessionController.swift"; sourceTree = SOURCE_ROOT;};
+		14A12280DB2BFF774B81772C /* FilmWorkshop/Camera/CameraSessionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE433D621DC708B257DB727A;};
+		EBE3AF59D957F1EE1D27E8CF /* FilmWorkshop/Camera/CaptureIngest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Camera/CaptureIngest.swift"; sourceTree = SOURCE_ROOT;};
+		8AF043E02F5604D8C66BBC56 /* FilmWorkshop/Camera/CaptureIngest.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBE3AF59D957F1EE1D27E8CF;};
+		26C0A504EA12A9C1F4881482 /* FilmWorkshop/Features/CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Features/CameraView.swift"; sourceTree = SOURCE_ROOT;};
+		4CAF29EB0779C0AD08A1AF89 /* FilmWorkshop/Features/CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26C0A504EA12A9C1F4881482;};
+
+		15B2E212921FED8772E2864E /* Tests/EditorStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/EditorStateTests.swift"; sourceTree = SOURCE_ROOT;};
+		3E302C340E1A8EA7E5EF05EA /* Tests/EditorStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15B2E212921FED8772E2864E;};
+
+		5F57548F9CB74EDD68F23FF6 /* FilmWorkshop/Features/EditorControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Features/EditorControls.swift"; sourceTree = SOURCE_ROOT;};
+		2DB2D6715DA042BA9A5283A4 /* FilmWorkshop/Features/EditorControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F57548F9CB74EDD68F23FF6;};
+
+		CEDE66D10B7840BDE5135C78 /* Tests/GradeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/GradeTests.swift"; sourceTree = SOURCE_ROOT;};
+		81C2CDB6C684A8FAE4B33534 /* Tests/GradeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEDE66D10B7840BDE5135C78;};
+		2069CC6C51459F864502E46A /* FilmWorkshop/Services/GradeRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FilmWorkshop/Services/GradeRenderer.swift"; sourceTree = SOURCE_ROOT;};
+		4BD56B1267F3EA6D6A56BE91 /* FilmWorkshop/Services/GradeRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2069CC6C51459F864502E46A;};
+		647A8A78BAEB8E8B772F1E3B /* SharedCore/GradeAdjustments.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SharedCore/GradeAdjustments.swift"; sourceTree = SOURCE_ROOT;};
+		45575F0E0E742BDE8C3C07B5 /* SharedCore/GradeAdjustments.swift in Sources */ = {isa = PBXBuildFile; fileRef = 647A8A78BAEB8E8B772F1E3B;};
+
+
+/* Begin PBXBuildFile section */
+		08F98668D1C6C3A474EAE617 /* FilmWorkshop/Models/WorkshopStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECDC284FDAB1BBFED83E8F68 /* FilmWorkshop/Models/WorkshopStore.swift */; };
+		0C08CD2D58C683FDD11492A9 /* ThirdParty/SpektraLab/engine/src/core/hanatos.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 896F6C534F313D8D52287D24 /* ThirdParty/SpektraLab/engine/src/core/hanatos.cpp */; };
+		1254377C9F40D543E735FE35 /* ThirdParty/SpektraLab/engine/src/core/spectral.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 07366691DD579350DF300329 /* ThirdParty/SpektraLab/engine/src/core/spectral.cpp */; };
+		14823DE7E568FBB99C4D4E49 /* FilmWorkshop/Features/LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A34C5E30B2FE5547535EA72 /* FilmWorkshop/Features/LibraryView.swift */; };
+		1E1301C56B71ACA1564E235D /* ThirdParty/SpektraLab/engine/src/core/latitude_fit.cpp in Sources */ = {isa = PBXBuildFile; fileRef = A5DC576224430351047CD000 /* ThirdParty/SpektraLab/engine/src/core/latitude_fit.cpp */; };
+		207695979B73BECB7F85A406 /* FilmWorkshop/App/FilmWorkshopApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBABC8390CAE8663E4D7EAD6 /* FilmWorkshop/App/FilmWorkshopApp.swift */; };
+		20842608333EDADF1FC45F30 /* ThirdParty/SpektraLab/engine/src/core/print_lut.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 9FD25272B56DC46BA0D3FAEA /* ThirdParty/SpektraLab/engine/src/core/print_lut.cpp */; };
+		25D1F17FF8493D357856977F /* Tests/WorkshopUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CCC761A4CD84BAC00B0D565 /* Tests/WorkshopUITests.swift */; };
+		2AC35105EB376613421B85F4 /* FilmWorkshop/Services/UITestFixture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 522D1FD996B532BA63418F7B /* FilmWorkshop/Services/UITestFixture.swift */; };
+		2C8EAE4F9B63DB46F88E2747 /* FilmWorkshop/Models/EditorModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BE8458974B03D26ECF618FF /* FilmWorkshop/Models/EditorModel.swift */; };
+		2FCBFC68E6D91D93223A9490 /* ThirdParty/SpektraLab/engine/src/core/printing.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 79A112E2C21FE7B6CD9D8984 /* ThirdParty/SpektraLab/engine/src/core/printing.cpp */; };
+		36B0A62E413C732EF95C3343 /* Tests/WorkshopTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15345EB8C145F1F0986B4B8E /* Tests/WorkshopTests.swift */; };
+		39378E65F397B9F426021C2C /* ThirdParty/SpektraLab/engine/src/pipeline/scene_latitude.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6AB58DEC76A983931CB32313 /* ThirdParty/SpektraLab/engine/src/pipeline/scene_latitude.cpp */; };
+		3FF93BF9B6FDDE5C8CF9BB8F /* ThirdParty/SpektraLab/engine/src/core/json.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 9C60A88B8979F4716B2532A1 /* ThirdParty/SpektraLab/engine/src/core/json.cpp */; };
+		560130CC2E0927E3EFF0DED6 /* ThirdParty/SpektraLab/engine/src/gpu/metal_impl.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 1A9C1AECF3E91C6A76EBDF83 /* ThirdParty/SpektraLab/engine/src/gpu/metal_impl.cpp */; };
+		5EA303FA2316B1B813C260AE /* ThirdParty/SpektraLab/engine/src/pipeline/blur.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 3F030F1F2F4ED0E97FD5871A /* ThirdParty/SpektraLab/engine/src/pipeline/blur.cpp */; };
+		65CCF72E0D8C17058FA1C306 /* ThirdParty/SpektraLab/engine/src/core/colour.cpp in Sources */ = {isa = PBXBuildFile; fileRef = F93F8B832FD6E1F04AE6EEA8 /* ThirdParty/SpektraLab/engine/src/core/colour.cpp */; };
+		6F5777769330145C52776AF0 /* ThirdParty/SpektraLab/engine/src/core/cam16.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C79CD30B9A60EA3AE5618B04 /* ThirdParty/SpektraLab/engine/src/core/cam16.cpp */; };
+		74E067B49257ABD306A3E0FF /* ThirdParty/SpektraLab/engine/src/core/blob.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 1F7339EB0C03CEB58E44A4D5 /* ThirdParty/SpektraLab/engine/src/core/blob.cpp */; };
+		83DC97CDE67C936B2201AD1A /* WorkshopResources in Resources */ = {isa = PBXBuildFile; fileRef = 4405D42FE3777B5C215D7F5B /* WorkshopResources */; };
+		84C9E075DAF432F2D2FB7BDD /* ThirdParty/SpektraLab/engine/src/core/numeric.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 9509A2D49D3812898975A5F3 /* ThirdParty/SpektraLab/engine/src/core/numeric.cpp */; };
+		86A43244B031F93C0F94CB45 /* ThirdParty/SpektraLab/engine/src/core/profile.cpp in Sources */ = {isa = PBXBuildFile; fileRef = EEA4C1A506743C7C38923FB8 /* ThirdParty/SpektraLab/engine/src/core/profile.cpp */; };
+		A3F8E2E74EED074F0234E4C9 /* ThirdParty/SpektraLab/engine/src/pipeline/engine.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 9439CC22DE5A71C12B25A744 /* ThirdParty/SpektraLab/engine/src/pipeline/engine.cpp */; };
+		AFCDD61C8985DFC431FB44E8 /* ThirdParty/SpektraLab/engine/src/pipeline/overscan.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 351E7D092A612E113045C710 /* ThirdParty/SpektraLab/engine/src/pipeline/overscan.cpp */; };
+		BBBB0D239CFD8929480529B2 /* ThirdParty/SpektraLab/engine/src/pipeline/windows_unported.cpp in Sources */ = {isa = PBXBuildFile; fileRef = DCC23A9B89110F6B99821AA9 /* ThirdParty/SpektraLab/engine/src/pipeline/windows_unported.cpp */; };
+		BF62BD42612E1C4B66419785 /* FilmWorkshop/Features/EditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2E6AF4E4F573537375F3680 /* FilmWorkshop/Features/EditorView.swift */; };
+		C079EA1750A3AA54F46176F0 /* ThirdParty/SpektraLab/engine/src/pipeline/contrast_mask.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 085926132E0E93DB8C1E5B96 /* ThirdParty/SpektraLab/engine/src/pipeline/contrast_mask.cpp */; };
+		C658BC73E627AD66C5390F4B /* ThirdParty/SpektraLab/engine/src/core/digital_intermediate.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 0D8340A09F45BAABC63BB36D /* ThirdParty/SpektraLab/engine/src/core/digital_intermediate.cpp */; };
+		CECC50E8E3D0236260A8701A /* FilmWorkshop/Services/FilmEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7B05D2B81D799B584EF29F6 /* FilmWorkshop/Services/FilmEngine.swift */; };
+		D5D05CC996A5FA493BD3846A /* ThirdParty/SpektraLab/engine/src/core/params.cpp in Sources */ = {isa = PBXBuildFile; fileRef = F8A208874A3A98E8073DF3FD /* ThirdParty/SpektraLab/engine/src/core/params.cpp */; };
+		D727D5F73F2A790133AA316F /* build/AdaptedSources/metal_gpu_ios.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 4CEDFB7FAD7DB70712B1E53A /* build/AdaptedSources/metal_gpu_ios.cpp */; };
+		DAE442EA2BF6EBC7B7A37BEF /* ThirdParty/SpektraLab/engine/src/core/curves.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 47147D291CF2A9DB30F84851 /* ThirdParty/SpektraLab/engine/src/core/curves.cpp */; };
+		EC900B21B85D07CEAE0A37FF /* ThirdParty/SpektraLab/engine/src/core/setup_cache.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6A8E8C45A0CD920221B02DA5 /* ThirdParty/SpektraLab/engine/src/core/setup_cache.cpp */; };
+		F104363C2679E72E05BF484F /* ThirdParty/SpektraLab/engine/src/pipeline/pipeline.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BB7155FE35B623A60C0AC32C /* ThirdParty/SpektraLab/engine/src/pipeline/pipeline.cpp */; };
+		F99BF3EB4526A04134AFF8E5 /* SharedCore/Catalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 591F773F2939EA0C68E59101 /* SharedCore/Catalog.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4BDE141A309867F1005F0070 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A6C245F929253AFD52A08D28;
+			remoteInfo = FilmWorkshop;
+		};
+		4BDE141B309867F1005F0070 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A6C245F929253AFD52A08D28;
+			remoteInfo = FilmWorkshop;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		07366691DD579350DF300329 /* ThirdParty/SpektraLab/engine/src/core/spectral.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/core/spectral.cpp; sourceTree = SOURCE_ROOT; };
+		085926132E0E93DB8C1E5B96 /* ThirdParty/SpektraLab/engine/src/pipeline/contrast_mask.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/pipeline/contrast_mask.cpp; sourceTree = SOURCE_ROOT; };
+		0D8340A09F45BAABC63BB36D /* ThirdParty/SpektraLab/engine/src/core/digital_intermediate.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/core/digital_intermediate.cpp; sourceTree = SOURCE_ROOT; };
+		15345EB8C145F1F0986B4B8E /* Tests/WorkshopTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/WorkshopTests.swift; sourceTree = SOURCE_ROOT; };
+		1A9C1AECF3E91C6A76EBDF83 /* ThirdParty/SpektraLab/engine/src/gpu/metal_impl.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/gpu/metal_impl.cpp; sourceTree = SOURCE_ROOT; };
+		1F7339EB0C03CEB58E44A4D5 /* ThirdParty/SpektraLab/engine/src/core/blob.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/core/blob.cpp; sourceTree = SOURCE_ROOT; };
+		2AC4511A3E3BCC8B3FA59F7B /* FilmWorkshop.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = FilmWorkshop.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		351E7D092A612E113045C710 /* ThirdParty/SpektraLab/engine/src/pipeline/overscan.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/pipeline/overscan.cpp; sourceTree = SOURCE_ROOT; };
+		3A34C5E30B2FE5547535EA72 /* FilmWorkshop/Features/LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilmWorkshop/Features/LibraryView.swift; sourceTree = SOURCE_ROOT; };
+		3F030F1F2F4ED0E97FD5871A /* ThirdParty/SpektraLab/engine/src/pipeline/blur.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/pipeline/blur.cpp; sourceTree = SOURCE_ROOT; };
+		4405D42FE3777B5C215D7F5B /* WorkshopResources */ = {isa = PBXFileReference; lastKnownFileType = folder; path = WorkshopResources; sourceTree = BUILT_PRODUCTS_DIR; };
+		47147D291CF2A9DB30F84851 /* ThirdParty/SpektraLab/engine/src/core/curves.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/core/curves.cpp; sourceTree = SOURCE_ROOT; };
+		4CEDFB7FAD7DB70712B1E53A /* build/AdaptedSources/metal_gpu_ios.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = build/AdaptedSources/metal_gpu_ios.cpp; sourceTree = SOURCE_ROOT; };
+		522D1FD996B532BA63418F7B /* FilmWorkshop/Services/UITestFixture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilmWorkshop/Services/UITestFixture.swift; sourceTree = SOURCE_ROOT; };
+		591F773F2939EA0C68E59101 /* SharedCore/Catalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedCore/Catalog.swift; sourceTree = SOURCE_ROOT; };
+		6A8E8C45A0CD920221B02DA5 /* ThirdParty/SpektraLab/engine/src/core/setup_cache.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/core/setup_cache.cpp; sourceTree = SOURCE_ROOT; };
+		6AB58DEC76A983931CB32313 /* ThirdParty/SpektraLab/engine/src/pipeline/scene_latitude.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/pipeline/scene_latitude.cpp; sourceTree = SOURCE_ROOT; };
+		6CCC761A4CD84BAC00B0D565 /* Tests/WorkshopUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/WorkshopUITests.swift; sourceTree = SOURCE_ROOT; };
+		79A112E2C21FE7B6CD9D8984 /* ThirdParty/SpektraLab/engine/src/core/printing.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/core/printing.cpp; sourceTree = SOURCE_ROOT; };
+		896F6C534F313D8D52287D24 /* ThirdParty/SpektraLab/engine/src/core/hanatos.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/core/hanatos.cpp; sourceTree = SOURCE_ROOT; };
+		8BE8458974B03D26ECF618FF /* FilmWorkshop/Models/EditorModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilmWorkshop/Models/EditorModel.swift; sourceTree = SOURCE_ROOT; };
+		9439CC22DE5A71C12B25A744 /* ThirdParty/SpektraLab/engine/src/pipeline/engine.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/pipeline/engine.cpp; sourceTree = SOURCE_ROOT; };
+		9509A2D49D3812898975A5F3 /* ThirdParty/SpektraLab/engine/src/core/numeric.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/core/numeric.cpp; sourceTree = SOURCE_ROOT; };
+		9C60A88B8979F4716B2532A1 /* ThirdParty/SpektraLab/engine/src/core/json.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/core/json.cpp; sourceTree = SOURCE_ROOT; };
+		9DA473090422E48C7FE67727 /* FilmWorkshopTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = FilmWorkshopTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9FD25272B56DC46BA0D3FAEA /* ThirdParty/SpektraLab/engine/src/core/print_lut.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/core/print_lut.cpp; sourceTree = SOURCE_ROOT; };
+		A5DC576224430351047CD000 /* ThirdParty/SpektraLab/engine/src/core/latitude_fit.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/core/latitude_fit.cpp; sourceTree = SOURCE_ROOT; };
+		A7B05D2B81D799B584EF29F6 /* FilmWorkshop/Services/FilmEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilmWorkshop/Services/FilmEngine.swift; sourceTree = SOURCE_ROOT; };
+		BB7155FE35B623A60C0AC32C /* ThirdParty/SpektraLab/engine/src/pipeline/pipeline.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/pipeline/pipeline.cpp; sourceTree = SOURCE_ROOT; };
+		C79CD30B9A60EA3AE5618B04 /* ThirdParty/SpektraLab/engine/src/core/cam16.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/core/cam16.cpp; sourceTree = SOURCE_ROOT; };
+		D2E6AF4E4F573537375F3680 /* FilmWorkshop/Features/EditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilmWorkshop/Features/EditorView.swift; sourceTree = SOURCE_ROOT; };
+		DCC23A9B89110F6B99821AA9 /* ThirdParty/SpektraLab/engine/src/pipeline/windows_unported.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/pipeline/windows_unported.cpp; sourceTree = SOURCE_ROOT; };
+		ECDC284FDAB1BBFED83E8F68 /* FilmWorkshop/Models/WorkshopStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilmWorkshop/Models/WorkshopStore.swift; sourceTree = SOURCE_ROOT; };
+		EEA4C1A506743C7C38923FB8 /* ThirdParty/SpektraLab/engine/src/core/profile.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/core/profile.cpp; sourceTree = SOURCE_ROOT; };
+		F8A208874A3A98E8073DF3FD /* ThirdParty/SpektraLab/engine/src/core/params.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/core/params.cpp; sourceTree = SOURCE_ROOT; };
+		F93F8B832FD6E1F04AE6EEA8 /* ThirdParty/SpektraLab/engine/src/core/colour.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ThirdParty/SpektraLab/engine/src/core/colour.cpp; sourceTree = SOURCE_ROOT; };
+		FBABC8390CAE8663E4D7EAD6 /* FilmWorkshop/App/FilmWorkshopApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilmWorkshop/App/FilmWorkshopApp.swift; sourceTree = SOURCE_ROOT; };
+		FEBBBB4C5FF266A5B7835231 /* FilmWorkshopUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = FilmWorkshopUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		B28B7AF69320201D1CF206EB = {
+			isa = PBXGroup;
+			children = (
+				DB7F9B4E333FE63ABF2EC647 /* Tests/Regression/PreflightTests.swift */,
+
+				FD40D70AEAFB82389AC8442A /* FilmWorkshop/Export/ExportJob.swift */,
+				317A9211AF3C9D1C61FEA67D /* FilmWorkshop/Features/RecentlyDeletedView.swift */,
+				3343BF7B346614A0CF75E3AD /* FilmWorkshop/Services/RenderScheduler.swift */,
+				A2F67ACBB30E22B8329571C1 /* FilmWorkshop/Services/WorkshopDiagnostics.swift */,
+
+				2AD51C54EC8B7A886614A981 /* Tests/Regression/LibraryIntegrityTests.swift */,
+				73EAF56B4A5BF1ABFBF5CB08 /* Tests/Regression/PreviewExportTests.swift */,
+
+				486A88BDF9CA2C1A2490E66B /* FilmWorkshop/Camera/CameraDial.swift */,
+				0A2932DE6416BB988AFDD389 /* FilmWorkshop/Camera/CameraPreview.swift */,
+				C9752F5C4B0A42F8CB86E5C1 /* FilmWorkshop/Camera/CaptureSaveCoordinator.swift */,
+				A7A63A2CED7FB3D89F4B9D94 /* Tests/CameraUITests.swift */,
+				4E4106E5716505F892A94ADF /* Tests/EditorUITests.swift */,
+				A2117FAB497B40536C0A6D68 /* Tests/LibraryUITests.swift */,
+				66F3D0A4B9CBFC1600104537 /* Tests/LightTableUITests.swift */,
+
+				C79D31A529764C7E57C5BB33 /* FilmWorkshop/Export/ExportService.swift */,
+				E7DDB979842AF3936DCF7B47 /* FilmWorkshop/Export/SignatureStamp.swift */,
+				C675C0943B2F3FC1B84D263F /* FilmWorkshop/Export/TemporaryExport.swift */,
+				FEFE475E1A405CDBD3DE40E0 /* FilmWorkshop/Services/FrameMetadata.swift */,
+
+				5561749BDA0C97BB671EF07C /* FilmWorkshop/Library/LibraryRepository.swift */,
+				38EB1C6DEA405649ACA01521 /* FilmWorkshop/Library/LibraryStorage.swift */,
+				437BDDE661B8B1E203EC853D /* FilmWorkshop/Library/PhotoImport.swift */,
+				A4F1966BCC5C970EFC545777 /* FilmWorkshop/Library/ThumbnailCache.swift */,
+
+				ABF1A041D30FC19C9E1C9472 /* Tests/LibraryWorkflowTests.swift */,
+
+				79CE69976BAE35D6BA1B981A /* FilmWorkshop/Features/LightTableView.swift */,
+				725F2A2AFD2C4C742AE38FC6 /* FilmWorkshop/Features/RecipeCopySheet.swift */,
+				331BF2CD75ED73D0B29B7139 /* FilmWorkshop/Models/LibraryWorkflow.swift */,
+				8259C303846069AD1F5B8D90 /* SharedCore/LightTableLayout.swift */,
+				E4819E39C32535D03A624F14 /* SharedCore/StoredTable.swift */,
+
+				E1E9CE64CF6F16E2CCEA1C73 /* Tests/PrintWorkflowTests.swift */,
+
+				126BBD1CEDA0C8C3387C38B4 /* FilmWorkshop/Features/ContactSheetView.swift */,
+				39B62971FDBBC6CF36281B23 /* FilmWorkshop/Features/ExportSignature.swift */,
+				7DD4A0588FE259E55B1F43EE /* FilmWorkshop/Features/FilmBrowser.swift */,
+				BAF9D75D35B1F43D36BC2BCB /* FilmWorkshop/Services/ContactSheet.swift */,
+
+				ED65E75A33DC812D16A10ED4 /* FilmWorkshop/Features/CameraSettingsView.swift */,
+				FFF4CE067046A0235CD38E8C /* SharedCore/ExportRecipe.swift */,
+
+				9D2427D5E5B48380612A4B2E /* Tests/CameraControlTests.swift */,
+
+				BAA5B60BAE461B9897D7F98E /* FilmWorkshop/Camera/CameraControls.swift */,
+
+				D9FE128DEF8D8DE813818EE4 /* Tests/FilmGateTests.swift */,
+				E284B1ABD49AFE08CECB2125 /* SharedCore/FilmGate.swift */,
+
+				33456098D4E532701CB3FDB3 /* Tests/CameraAcceptanceTests.swift */,
+
+				87BBE85598F3A7E9DE48C3B9 /* Tests/CameraTests.swift */,
+				655B127D8E138049897D6D1E /* FilmWorkshop/Camera/CameraModels.swift */,
+				FE433D621DC708B257DB727A /* FilmWorkshop/Camera/CameraSessionController.swift */,
+				EBE3AF59D957F1EE1D27E8CF /* FilmWorkshop/Camera/CaptureIngest.swift */,
+				26C0A504EA12A9C1F4881482 /* FilmWorkshop/Features/CameraView.swift */,
+
+				15B2E212921FED8772E2864E /* Tests/EditorStateTests.swift */,
+
+				5F57548F9CB74EDD68F23FF6 /* FilmWorkshop/Features/EditorControls.swift */,
+
+				CEDE66D10B7840BDE5135C78 /* Tests/GradeTests.swift */,
+				2069CC6C51459F864502E46A /* FilmWorkshop/Services/GradeRenderer.swift */,
+				647A8A78BAEB8E8B772F1E3B /* SharedCore/GradeAdjustments.swift */,
+
+				FBABC8390CAE8663E4D7EAD6 /* FilmWorkshop/App/FilmWorkshopApp.swift */,
+				D2E6AF4E4F573537375F3680 /* FilmWorkshop/Features/EditorView.swift */,
+				3A34C5E30B2FE5547535EA72 /* FilmWorkshop/Features/LibraryView.swift */,
+				8BE8458974B03D26ECF618FF /* FilmWorkshop/Models/EditorModel.swift */,
+				ECDC284FDAB1BBFED83E8F68 /* FilmWorkshop/Models/WorkshopStore.swift */,
+				A7B05D2B81D799B584EF29F6 /* FilmWorkshop/Services/FilmEngine.swift */,
+				522D1FD996B532BA63418F7B /* FilmWorkshop/Services/UITestFixture.swift */,
+				591F773F2939EA0C68E59101 /* SharedCore/Catalog.swift */,
+				1F7339EB0C03CEB58E44A4D5 /* ThirdParty/SpektraLab/engine/src/core/blob.cpp */,
+				C79CD30B9A60EA3AE5618B04 /* ThirdParty/SpektraLab/engine/src/core/cam16.cpp */,
+				F93F8B832FD6E1F04AE6EEA8 /* ThirdParty/SpektraLab/engine/src/core/colour.cpp */,
+				47147D291CF2A9DB30F84851 /* ThirdParty/SpektraLab/engine/src/core/curves.cpp */,
+				0D8340A09F45BAABC63BB36D /* ThirdParty/SpektraLab/engine/src/core/digital_intermediate.cpp */,
+				896F6C534F313D8D52287D24 /* ThirdParty/SpektraLab/engine/src/core/hanatos.cpp */,
+				9C60A88B8979F4716B2532A1 /* ThirdParty/SpektraLab/engine/src/core/json.cpp */,
+				A5DC576224430351047CD000 /* ThirdParty/SpektraLab/engine/src/core/latitude_fit.cpp */,
+				9509A2D49D3812898975A5F3 /* ThirdParty/SpektraLab/engine/src/core/numeric.cpp */,
+				F8A208874A3A98E8073DF3FD /* ThirdParty/SpektraLab/engine/src/core/params.cpp */,
+				9FD25272B56DC46BA0D3FAEA /* ThirdParty/SpektraLab/engine/src/core/print_lut.cpp */,
+				79A112E2C21FE7B6CD9D8984 /* ThirdParty/SpektraLab/engine/src/core/printing.cpp */,
+				EEA4C1A506743C7C38923FB8 /* ThirdParty/SpektraLab/engine/src/core/profile.cpp */,
+				6A8E8C45A0CD920221B02DA5 /* ThirdParty/SpektraLab/engine/src/core/setup_cache.cpp */,
+				07366691DD579350DF300329 /* ThirdParty/SpektraLab/engine/src/core/spectral.cpp */,
+				1A9C1AECF3E91C6A76EBDF83 /* ThirdParty/SpektraLab/engine/src/gpu/metal_impl.cpp */,
+				3F030F1F2F4ED0E97FD5871A /* ThirdParty/SpektraLab/engine/src/pipeline/blur.cpp */,
+				085926132E0E93DB8C1E5B96 /* ThirdParty/SpektraLab/engine/src/pipeline/contrast_mask.cpp */,
+				9439CC22DE5A71C12B25A744 /* ThirdParty/SpektraLab/engine/src/pipeline/engine.cpp */,
+				351E7D092A612E113045C710 /* ThirdParty/SpektraLab/engine/src/pipeline/overscan.cpp */,
+				BB7155FE35B623A60C0AC32C /* ThirdParty/SpektraLab/engine/src/pipeline/pipeline.cpp */,
+				6AB58DEC76A983931CB32313 /* ThirdParty/SpektraLab/engine/src/pipeline/scene_latitude.cpp */,
+				DCC23A9B89110F6B99821AA9 /* ThirdParty/SpektraLab/engine/src/pipeline/windows_unported.cpp */,
+				4CEDFB7FAD7DB70712B1E53A /* build/AdaptedSources/metal_gpu_ios.cpp */,
+				15345EB8C145F1F0986B4B8E /* Tests/WorkshopTests.swift */,
+				6CCC761A4CD84BAC00B0D565 /* Tests/WorkshopUITests.swift */,
+				4405D42FE3777B5C215D7F5B /* WorkshopResources */,
+				FBDC4F23F93125BBEEAE800C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FBDC4F23F93125BBEEAE800C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2AC4511A3E3BCC8B3FA59F7B /* FilmWorkshop.app */,
+				9DA473090422E48C7FE67727 /* FilmWorkshopTests.xctest */,
+				FEBBBB4C5FF266A5B7835231 /* FilmWorkshopUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		273C4552A11B95C7B6A88ABB /* FilmWorkshopTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9F97541D1C50E586964B0EBF /* Build configuration list for PBXNativeTarget "FilmWorkshopTests" */;
+			buildPhases = (
+				7969772C91EAEDA83F2D3C49 /* Sources */,
+				523BFD0F575CD7EBC9143C74 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				748811DE9E6980DE47DC929A /* PBXTargetDependency */,
+			);
+			name = FilmWorkshopTests;
+			productName = FilmWorkshopTests;
+			productReference = 9DA473090422E48C7FE67727 /* FilmWorkshopTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		954BCEFBC003CB9DEBB16CA6 /* FilmWorkshopUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A6B30639A13879C781A933CE /* Build configuration list for PBXNativeTarget "FilmWorkshopUITests" */;
+			buildPhases = (
+				8602B4A268BA7DF974127BF0 /* Sources */,
+				326BEA299A865667C058FBB5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F3F28B79A7DB331FDD353FD1 /* PBXTargetDependency */,
+			);
+			name = FilmWorkshopUITests;
+			productName = FilmWorkshopUITests;
+			productReference = FEBBBB4C5FF266A5B7835231 /* FilmWorkshopUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		A6C245F929253AFD52A08D28 /* FilmWorkshop */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FCC0C30A6BB51F08B53AAF4B /* Build configuration list for PBXNativeTarget "FilmWorkshop" */;
+			buildPhases = (
+				4B5107A62E64585C048A3202 /* Build iOS Metal and bundle engine */,
+				B8158A0160C712A68DAA54E6 /* Sources */,
+				4CAA858ECCE213BDF51D34C5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FilmWorkshop;
+			productName = FilmWorkshop;
+			productReference = 2AC4511A3E3BCC8B3FA59F7B /* FilmWorkshop.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2700;
+			};
+			buildConfigurationList = 862894B703A6DEDF96A9DD6C /* Build configuration list for PBXProject "FilmWorkshop" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh_CN,
+				en,
+				Base,
+			);
+			mainGroup = B28B7AF69320201D1CF206EB;
+			productRefGroup = FBDC4F23F93125BBEEAE800C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A6C245F929253AFD52A08D28 /* FilmWorkshop */,
+				273C4552A11B95C7B6A88ABB /* FilmWorkshopTests */,
+				954BCEFBC003CB9DEBB16CA6 /* FilmWorkshopUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		326BEA299A865667C058FBB5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4CAA858ECCE213BDF51D34C5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83DC97CDE67C936B2201AD1A /* WorkshopResources in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		523BFD0F575CD7EBC9143C74 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		4B5107A62E64585C048A3202 /* Build iOS Metal and bundle engine */ = {
+			isa = PBXShellScriptBuildPhase;
+			inputFileListPaths = (
+				"$(SRCROOT)/Scripts/MetalInputs.xcfilelist",
+			);
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Build iOS Metal and bundle engine";
+			outputPaths = (
+				"$(SRCROOT)/build/AdaptedSources/metal_gpu_ios.cpp",
+				"$(BUILT_PRODUCTS_DIR)/WorkshopResources/engine/spektrafilm.metallib",
+				"$(BUILT_PRODUCTS_DIR)/WorkshopResources/grade.metallib",
+				"$(DERIVED_FILE_DIR)/WorkshopResources.stamp",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "\"$SRCROOT/Scripts/build-metal.sh\"";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7969772C91EAEDA83F2D3C49 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ACF6355F28C6E63F2DC54567 /* Tests/Regression/PreflightTests.swift in Sources */,
+
+				231DD3FD9CEFB6630851DA1F /* Tests/Regression/LibraryIntegrityTests.swift in Sources */,
+				9B3877ABCE584AD0D555449A /* Tests/Regression/PreviewExportTests.swift in Sources */,
+
+				BA05C84F12ED9C600D7C6F56 /* Tests/LibraryWorkflowTests.swift in Sources */,
+
+				85EB78F71E34A7E54D04FC1D /* Tests/PrintWorkflowTests.swift in Sources */,
+
+				3A075A4790C3F6602F375745 /* Tests/CameraControlTests.swift in Sources */,
+
+				5687FC24C613F56072FB2CD6 /* Tests/FilmGateTests.swift in Sources */,
+
+				23AA0A1608E2E35C625891B1 /* Tests/CameraAcceptanceTests.swift in Sources */,
+
+				A356850ABC29828AF744C6E8 /* Tests/CameraTests.swift in Sources */,
+
+				3E302C340E1A8EA7E5EF05EA /* Tests/EditorStateTests.swift in Sources */,
+
+				81C2CDB6C684A8FAE4B33534 /* Tests/GradeTests.swift in Sources */,
+
+				36B0A62E413C732EF95C3343 /* Tests/WorkshopTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8602B4A268BA7DF974127BF0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				924F954690D3616A9A1AB28C /* Tests/CameraUITests.swift in Sources */,
+				5C6C3B45148CE64FFEC6C353 /* Tests/EditorUITests.swift in Sources */,
+				DBCBB59D391D8C0B0C87B9E2 /* Tests/LibraryUITests.swift in Sources */,
+				DF874B9903F80C2616C2B894 /* Tests/LightTableUITests.swift in Sources */,
+
+				25D1F17FF8493D357856977F /* Tests/WorkshopUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B8158A0160C712A68DAA54E6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				117B426800D335D163B27EA9 /* FilmWorkshop/Export/ExportJob.swift in Sources */,
+				CFBB1108451840964BD42725 /* FilmWorkshop/Features/RecentlyDeletedView.swift in Sources */,
+				0E3FF1D92D066B446B33460A /* FilmWorkshop/Services/RenderScheduler.swift in Sources */,
+				C31950AFA779381E316BD24A /* FilmWorkshop/Services/WorkshopDiagnostics.swift in Sources */,
+
+				914F03FC8617836C31AD042A /* FilmWorkshop/Camera/CameraDial.swift in Sources */,
+				961BA511B72BD34E2990C7A0 /* FilmWorkshop/Camera/CameraPreview.swift in Sources */,
+				092A6FDD093F2FFC94692D8B /* FilmWorkshop/Camera/CaptureSaveCoordinator.swift in Sources */,
+
+				778EFB0CB5D9D2800037AFE0 /* FilmWorkshop/Export/ExportService.swift in Sources */,
+				D570EB14A313FF87F6BB35D6 /* FilmWorkshop/Export/SignatureStamp.swift in Sources */,
+				FB6792C5AC4577CCFF717358 /* FilmWorkshop/Export/TemporaryExport.swift in Sources */,
+				B3FCDD4145395BA3C2D5E69C /* FilmWorkshop/Services/FrameMetadata.swift in Sources */,
+
+				72125295D0E5E35B05C99FED /* FilmWorkshop/Library/LibraryRepository.swift in Sources */,
+				220457699622EDDE44339AA6 /* FilmWorkshop/Library/LibraryStorage.swift in Sources */,
+				38ECAADB38C7C5B3CFD7B186 /* FilmWorkshop/Library/PhotoImport.swift in Sources */,
+				58FB10A9B3AFC89261729408 /* FilmWorkshop/Library/ThumbnailCache.swift in Sources */,
+
+				F9D806C9F0D4DB1B6EFE36F6 /* FilmWorkshop/Features/LightTableView.swift in Sources */,
+				4F1D04CD36E72B500A659BA7 /* FilmWorkshop/Features/RecipeCopySheet.swift in Sources */,
+				DEF2E7B2BA300D999920B487 /* FilmWorkshop/Models/LibraryWorkflow.swift in Sources */,
+				ADEACF78AE49B048CC35CFB8 /* SharedCore/LightTableLayout.swift in Sources */,
+				E7BD6492A99E82BE8F1E3C22 /* SharedCore/StoredTable.swift in Sources */,
+
+				1F79D59BA20DC656010D73CA /* FilmWorkshop/Features/ContactSheetView.swift in Sources */,
+				772A8F2ED7A8C3F30B6908FB /* FilmWorkshop/Features/ExportSignature.swift in Sources */,
+				AFAE4B23C21AE29796DA868D /* FilmWorkshop/Features/FilmBrowser.swift in Sources */,
+				B76EA54A6F0B06EEA4E078FE /* FilmWorkshop/Services/ContactSheet.swift in Sources */,
+
+				C46CC12EB1B5DB757EC7EDEF /* FilmWorkshop/Features/CameraSettingsView.swift in Sources */,
+				20C0B40B5091DE6F0711047F /* SharedCore/ExportRecipe.swift in Sources */,
+
+				7791C64289CC1FD844FAC8B8 /* FilmWorkshop/Camera/CameraControls.swift in Sources */,
+
+				22674736EA8D4B8FC173C8B3 /* SharedCore/FilmGate.swift in Sources */,
+
+				BE541800C79DD10B1482B078 /* FilmWorkshop/Camera/CameraModels.swift in Sources */,
+				14A12280DB2BFF774B81772C /* FilmWorkshop/Camera/CameraSessionController.swift in Sources */,
+				8AF043E02F5604D8C66BBC56 /* FilmWorkshop/Camera/CaptureIngest.swift in Sources */,
+				4CAF29EB0779C0AD08A1AF89 /* FilmWorkshop/Features/CameraView.swift in Sources */,
+
+				2DB2D6715DA042BA9A5283A4 /* FilmWorkshop/Features/EditorControls.swift in Sources */,
+
+				4BD56B1267F3EA6D6A56BE91 /* FilmWorkshop/Services/GradeRenderer.swift in Sources */,
+				45575F0E0E742BDE8C3C07B5 /* SharedCore/GradeAdjustments.swift in Sources */,
+
+				207695979B73BECB7F85A406 /* FilmWorkshop/App/FilmWorkshopApp.swift in Sources */,
+				BF62BD42612E1C4B66419785 /* FilmWorkshop/Features/EditorView.swift in Sources */,
+				14823DE7E568FBB99C4D4E49 /* FilmWorkshop/Features/LibraryView.swift in Sources */,
+				2C8EAE4F9B63DB46F88E2747 /* FilmWorkshop/Models/EditorModel.swift in Sources */,
+				08F98668D1C6C3A474EAE617 /* FilmWorkshop/Models/WorkshopStore.swift in Sources */,
+				CECC50E8E3D0236260A8701A /* FilmWorkshop/Services/FilmEngine.swift in Sources */,
+				2AC35105EB376613421B85F4 /* FilmWorkshop/Services/UITestFixture.swift in Sources */,
+				F99BF3EB4526A04134AFF8E5 /* SharedCore/Catalog.swift in Sources */,
+				74E067B49257ABD306A3E0FF /* ThirdParty/SpektraLab/engine/src/core/blob.cpp in Sources */,
+				6F5777769330145C52776AF0 /* ThirdParty/SpektraLab/engine/src/core/cam16.cpp in Sources */,
+				65CCF72E0D8C17058FA1C306 /* ThirdParty/SpektraLab/engine/src/core/colour.cpp in Sources */,
+				DAE442EA2BF6EBC7B7A37BEF /* ThirdParty/SpektraLab/engine/src/core/curves.cpp in Sources */,
+				C658BC73E627AD66C5390F4B /* ThirdParty/SpektraLab/engine/src/core/digital_intermediate.cpp in Sources */,
+				0C08CD2D58C683FDD11492A9 /* ThirdParty/SpektraLab/engine/src/core/hanatos.cpp in Sources */,
+				3FF93BF9B6FDDE5C8CF9BB8F /* ThirdParty/SpektraLab/engine/src/core/json.cpp in Sources */,
+				1E1301C56B71ACA1564E235D /* ThirdParty/SpektraLab/engine/src/core/latitude_fit.cpp in Sources */,
+				84C9E075DAF432F2D2FB7BDD /* ThirdParty/SpektraLab/engine/src/core/numeric.cpp in Sources */,
+				D5D05CC996A5FA493BD3846A /* ThirdParty/SpektraLab/engine/src/core/params.cpp in Sources */,
+				20842608333EDADF1FC45F30 /* ThirdParty/SpektraLab/engine/src/core/print_lut.cpp in Sources */,
+				2FCBFC68E6D91D93223A9490 /* ThirdParty/SpektraLab/engine/src/core/printing.cpp in Sources */,
+				86A43244B031F93C0F94CB45 /* ThirdParty/SpektraLab/engine/src/core/profile.cpp in Sources */,
+				EC900B21B85D07CEAE0A37FF /* ThirdParty/SpektraLab/engine/src/core/setup_cache.cpp in Sources */,
+				1254377C9F40D543E735FE35 /* ThirdParty/SpektraLab/engine/src/core/spectral.cpp in Sources */,
+				560130CC2E0927E3EFF0DED6 /* ThirdParty/SpektraLab/engine/src/gpu/metal_impl.cpp in Sources */,
+				5EA303FA2316B1B813C260AE /* ThirdParty/SpektraLab/engine/src/pipeline/blur.cpp in Sources */,
+				C079EA1750A3AA54F46176F0 /* ThirdParty/SpektraLab/engine/src/pipeline/contrast_mask.cpp in Sources */,
+				A3F8E2E74EED074F0234E4C9 /* ThirdParty/SpektraLab/engine/src/pipeline/engine.cpp in Sources */,
+				AFCDD61C8985DFC431FB44E8 /* ThirdParty/SpektraLab/engine/src/pipeline/overscan.cpp in Sources */,
+				F104363C2679E72E05BF484F /* ThirdParty/SpektraLab/engine/src/pipeline/pipeline.cpp in Sources */,
+				39378E65F397B9F426021C2C /* ThirdParty/SpektraLab/engine/src/pipeline/scene_latitude.cpp in Sources */,
+				BBBB0D239CFD8929480529B2 /* ThirdParty/SpektraLab/engine/src/pipeline/windows_unported.cpp in Sources */,
+				D727D5F73F2A790133AA316F /* build/AdaptedSources/metal_gpu_ios.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		748811DE9E6980DE47DC929A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A6C245F929253AFD52A08D28 /* FilmWorkshop */;
+			targetProxy = 4BDE141A309867F1005F0070 /* PBXContainerItemProxy */;
+		};
+		F3F28B79A7DB331FDD353FD1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A6C245F929253AFD52A08D28 /* FilmWorkshop */;
+			targetProxy = 4BDE141B309867F1005F0070 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		89E1FD6268CC0F221A2BE178 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8F1F85D90B35E1F2EC4EB887 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/include",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/src",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/src/core",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/src/gpu",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/third_party/metal-cpp",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(inherited)",
+					"-fblocks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lc++",
+					"-framework",
+					Metal,
+					"-framework",
+					QuartzCore,
+					"-framework",
+					CoreText,
+					"-framework",
+					CoreGraphics,
+					"-framework",
+					Accelerate,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.filmworkshop.development.FilmWorkshopUITests;
+				PRODUCT_NAME = FilmWorkshopUITests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = FilmWorkshop;
+			};
+			name = Debug;
+		};
+		946FE7BFDB911B9B56ABE774 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_TESTABILITY = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/include",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/src",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/src/core",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/src/gpu",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/third_party/metal-cpp",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(inherited)",
+					"-fblocks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lc++",
+					"-framework",
+					Metal,
+					"-framework",
+					QuartzCore,
+					"-framework",
+					CoreText,
+					"-framework",
+					CoreGraphics,
+					"-framework",
+					Accelerate,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.filmworkshop.development.FilmWorkshopUITests;
+				PRODUCT_NAME = FilmWorkshopUITests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = FilmWorkshop;
+			};
+			name = Release;
+		};
+		98EDF62A4BFAE3DA984B9F58 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_TESTABILITY = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/include",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/src",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/src/core",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/src/gpu",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/third_party/metal-cpp",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(inherited)",
+					"-fblocks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lc++",
+					"-framework",
+					Metal,
+					"-framework",
+					QuartzCore,
+					"-framework",
+					CoreText,
+					"-framework",
+					CoreGraphics,
+					"-framework",
+					Accelerate,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.filmworkshop.development.FilmWorkshopTests;
+				PRODUCT_NAME = FilmWorkshopTests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FilmWorkshop.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FilmWorkshop";
+				TEST_TARGET_NAME = FilmWorkshop;
+			};
+			name = Release;
+		};
+		CCB2BBDAA871470E95F73E80 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_TESTABILITY = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/include",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/src",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/src/core",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/src/gpu",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/third_party/metal-cpp",
+				);
+				INFOPLIST_KEY_CFBundleDisplayName = "胶片工坊";
+				INFOPLIST_KEY_NSCameraUsageDescription = "胶片工坊使用相机拍摄照片，用于本地胶片冲洗。拍摄仅在本机完成，不上传照片。";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "将完成的照片保存到系统相册。";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "选择照片进行本地胶片冲洗。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(inherited)",
+					"-fblocks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lc++",
+					"-framework",
+					Metal,
+					"-framework",
+					QuartzCore,
+					"-framework",
+					CoreText,
+					"-framework",
+					CoreGraphics,
+					"-framework",
+					Accelerate,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.filmworkshop.development;
+				PRODUCT_NAME = FilmWorkshop;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "FilmWorkshop/App/FilmWorkshop-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E6DE6C99132752C914FEF632 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ENABLE_TESTABILITY = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		F18A2CBF8AF933C856E0B3CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/include",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/src",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/src/core",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/src/gpu",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/third_party/metal-cpp",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(inherited)",
+					"-fblocks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lc++",
+					"-framework",
+					Metal,
+					"-framework",
+					QuartzCore,
+					"-framework",
+					CoreText,
+					"-framework",
+					CoreGraphics,
+					"-framework",
+					Accelerate,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.filmworkshop.development.FilmWorkshopTests;
+				PRODUCT_NAME = FilmWorkshopTests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FilmWorkshop.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FilmWorkshop";
+				TEST_TARGET_NAME = FilmWorkshop;
+			};
+			name = Debug;
+		};
+		F8D5C0A4EDB9248833EE95EB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/include",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/src",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/src/core",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/src/gpu",
+					"$(SRCROOT)/ThirdParty/SpektraLab/engine/third_party/metal-cpp",
+				);
+				INFOPLIST_KEY_CFBundleDisplayName = "胶片工坊";
+				INFOPLIST_KEY_NSCameraUsageDescription = "胶片工坊使用相机拍摄照片，用于本地胶片冲洗。拍摄仅在本机完成，不上传照片。";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "将完成的照片保存到系统相册。";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "选择照片进行本地胶片冲洗。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(inherited)",
+					"-fblocks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lc++",
+					"-framework",
+					Metal,
+					"-framework",
+					QuartzCore,
+					"-framework",
+					CoreText,
+					"-framework",
+					CoreGraphics,
+					"-framework",
+					Accelerate,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.filmworkshop.development;
+				PRODUCT_NAME = FilmWorkshop;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OBJC_BRIDGING_HEADER = "FilmWorkshop/App/FilmWorkshop-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		862894B703A6DEDF96A9DD6C /* Build configuration list for PBXProject "FilmWorkshop" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89E1FD6268CC0F221A2BE178 /* Debug */,
+				E6DE6C99132752C914FEF632 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9F97541D1C50E586964B0EBF /* Build configuration list for PBXNativeTarget "FilmWorkshopTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F18A2CBF8AF933C856E0B3CD /* Debug */,
+				98EDF62A4BFAE3DA984B9F58 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A6B30639A13879C781A933CE /* Build configuration list for PBXNativeTarget "FilmWorkshopUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F1F85D90B35E1F2EC4EB887 /* Debug */,
+				946FE7BFDB911B9B56ABE774 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FCC0C30A6BB51F08B53AAF4B /* Build configuration list for PBXNativeTarget "FilmWorkshop" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F8D5C0A4EDB9248833EE95EB /* Debug */,
+				CCB2BBDAA871470E95F73E80 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}

@@ -1,0 +1,48 @@
+Film Workshop / 胶片工坊 v0.1.0
+Unofficial iPhone adaptation of SpektraLab 1.3.4
+Pinned upstream: fd891c6bc5eb350387602deb5c1ef9b6dcdab948
+https://github.com/JamesQiu2005/SpektraLab
+
+Original physical model and original film/paper profiles: Andrea Volpato
+https://github.com/andreavolpato/spektrafilm
+SpektraLab native engine and product profiles: Hanze Qiu / JamesQiu2005
+metal-cpp: Apple Inc.
+
+Code: GPL-3.0-or-later. Original profiles and derived print LUTs: CC BY-SA 4.0.
+metal-cpp: Apache-2.0. Product profiles: see ProductProfiles-NOTICE.md.
+Original profile data and physical kernels are unmodified. This adaptation adds
+SwiftUI iOS UI, local photo library, state/recommendation models, input
+and output integration and an isolated simulator output-texture adapter.
+
+The scan-side grade (GradeAdjustments.swift, GradeRenderer.swift, Grade.metal)
+adapts SpektraLab 1.3.4 Model/Adjustments.swift, Model/CurveMath.swift,
+Model/Mask.swift and Canvas/Shaders.metal from the pinned source above, under
+GPL-3.0-or-later. It uses the current iOS encoded-sRGB contract and its 0.4614
+mid-gray pivot. The compute wrapper omits dormant masks and DI decoding.
+Curve sampling addresses endpoint LUT values at texel centres, correcting a
+small inherited identity-channel drift; the physical kernels remain unchanged.
+
+Film Workshop contributors, 2026-12-26. Source for this iOS adaptation:
+https://github.com/zeekailuo/FilmWorkshop
+See NOTICE.md and the release tag for changes and build instructions.
+
+The film cards are original typographic layouts. The light table's stand-loupe
+control adapts the licensed upstream drawing identified below.
+No affiliation or endorsement is implied.
+
+LightTableLayout.swift and StoredTable.swift contain code from Hanze Qiu /
+JamesQiu2005's SpektraLab, tag spektralab-v2.4.2, commit
+b51e6723b5f7ed779d5984a3958d15f5eb35b5ee, GPL-3.0-or-later.
+https://github.com/JamesQiu2005/SpektraLab/tree/b51e6723b5f7ed779d5984a3958d15f5eb35b5ee/app/SpektraLab/Sources/LightTable
+Film Workshop selected the layout and viewport from LightTableModel.swift
+and the StoredTable snapshot from LightTableStore.swift on 2026-12-01.
+The SwiftUI table uses the millimetre scale from LightTableShaders.swift.
+On 2026-12-02, the iOS table added touch navigation and safe loupe placement
+from LightTableTouch.swift and the standLoupe outline from
+Sources/DesignSystem/DrawnIcons.swift of the same GPL-licensed revision.
+LibraryWorkflow.swift adapts Mac/Library/MacLibraryModels.swift (MacImageQuery)
+and Model/SettingsClipboard.swift to the local PhotoRecord and EditRecipe.
+
+Film Workshop's 2026-12-01 iOS Metal adapter retains the RGBA16 result buffer
+for output canvases larger than one device texture. Its scan-side grade reads
+and writes tiles in full-image coordinates.
